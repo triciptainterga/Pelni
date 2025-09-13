@@ -1,0 +1,90 @@
+Time: 04/05/2025 01:46:30:912 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+---------------------------Success-------------------------------------------------------
+
+Time: 04/05/2025 01:46:31:158 AM
+---------------------------Success-------------------------------------------------------
+Message: UPDATE MSUSER SET LOGIN='1', IdAUX='9', DescAUX='READY', AUTHORITY='SJWHVJ34BKQ5UGITRATPDKEXQTWSEC57PZDW74ZJX326W3LU7P' WHERE USERNAME =''
+---------------------------Success-------------------------------------------------------
+
+Time: 04/05/2025 01:47:47:072 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+---------------------------Success-------------------------------------------------------
+
+Time: 04/05/2025 01:49:01:612 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+---------------------------Success-------------------------------------------------------
+
+Time: 04/05/2025 01:49:01:635 AM
+---------------------------Success-------------------------------------------------------
+Message: UPDATE MSUSER SET LOGIN='1', IdAUX='9', DescAUX='READY', AUTHORITY='5QR2O4SNNIH686H6J2D8INC255APUUB5SJCZ1M4ZG1B6DICSOB' WHERE USERNAME ='admin'
+---------------------------Success-------------------------------------------------------
+
+Time: 04/05/2025 01:49:16:109 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+---------------------------Success-------------------------------------------------------
+
+Time: 04/05/2025 01:49:28:338 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+---------------------------Success-------------------------------------------------------
+
+Time: 04/05/2025 01:49:28:374 AM
+---------------------------Success-------------------------------------------------------
+Message: UPDATE MSUSER SET LOGIN='1', IdAUX='9', DescAUX='READY', AUTHORITY='OZJ8PW5O3P8TKPJ4F51SNIIH807B4CW25RAL4SEM1E2JIJTMFQ' WHERE USERNAME ='admin'
+---------------------------Success-------------------------------------------------------
+
+Time: 04/05/2025 01:50:11:625 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+---------------------------Success-------------------------------------------------------
+
+Time: 04/05/2025 01:52:24:131 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+---------------------------Success-------------------------------------------------------
+
+Time: 04/05/2025 01:52:24:278 AM
+---------------------------Success-------------------------------------------------------
+Message: UPDATE MSUSER SET LOGIN='1', IdAUX='9', DescAUX='READY', AUTHORITY='ELKCZKEWXAO8PSLER7NMAEQGJ5IKYVISPOTZN6QH1HSJ7V4MU0' WHERE USERNAME ='admin'
+---------------------------Success-------------------------------------------------------
+
+Time: 04/05/2025 01:53:41:350 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+---------------------------Success-------------------------------------------------------
+
+Time: 04/05/2025 01:53:57:581 AM
+---------------------------Success-------------------------------------------------------
+Message: UPDATE MSUSER SET LOGIN='1', IdAUX='9', DescAUX='READY', AUTHORITY='LDCPTQB16AOS4I5OLO7BKC702K4IJPBM8OSABBV80CSB71F6AW' WHERE USERNAME ='admin'
+---------------------------Success-------------------------------------------------------
+
+Time: 04/05/2025 01:54:04:041 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+---------------------------Success-------------------------------------------------------
+
+Time: 04/05/2025 01:54:06:932 AM
+---------------------------Success-------------------------------------------------------
+Message: UPDATE MSUSER SET LOGIN='1', IdAUX='9', DescAUX='READY', AUTHORITY='0KPKXI5EZ33YZKSKW0UQH71B0ZX5UP5H0IIXL5TKQTYTX7WKA7' WHERE USERNAME ='admin'
+---------------------------Success-------------------------------------------------------
+
+Time: 04/05/2025 01:54:39:486 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+---------------------------Success-------------------------------------------------------
+
+Time: 04/05/2025 01:55:16:757 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+---------------------------Success-------------------------------------------------------
+
+Time: 04/05/2025 01:56:06:471 AM
+---------------------------Success-------------------------------------------------------
+Message: UPDATE MSUSER SET LOGIN='1', IdAUX='9', DescAUX='READY', AUTHORITY='16GLHET8ZB8JP645U5MQMKEZQBIIV5DRB7660EQM6E8FYZV3PK' WHERE USERNAME ='admin'
+---------------------------Success-------------------------------------------------------
+

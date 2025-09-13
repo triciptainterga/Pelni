@@ -1,0 +1,10 @@
+Time: 05/04/2025 12:24:46:505 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM USER_SettingChannel Where UserName='wanda' And Url='1_journey_new.aspx'
+---------------------------Success-------------------------------------------------------
+
+Time: 05/04/2025 12:24:48:655 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM TrmMenuPreviledge Where USERID='Agent' And (UrlUser1='1_journey_new.aspx' OR UrlUser2='1_journey_new.aspx' OR UrlUser3='1_journey_new.aspx')
+---------------------------Success-------------------------------------------------------
+

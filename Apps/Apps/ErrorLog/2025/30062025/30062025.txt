@@ -1,0 +1,55 @@
+Time: 30/06/2025 10:27:13:376 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+---------------------------Success-------------------------------------------------------
+
+Time: 30/06/2025 10:27:13:466 AM
+---------------------------Success-------------------------------------------------------
+Message: UPDATE MSUSER SET LOGIN='1', IdAUX='9', DescAUX='READY', AUTHORITY='AO75WCSCDYIEVGTONGVWL2GF0IJTYCP86BPAPD5XSHSF31HBZX' WHERE USERNAME ='wanda'
+---------------------------Success-------------------------------------------------------
+
+Time: 30/06/2025 10:27:13:641 AM
+---------------------------Success-------------------------------------------------------
+Message: UPDATE MSUSER SET LOGIN='1', IdAUX='9', DescAUX='READY', AUTHORITY='44GUKNUMND7N4X73X3JIGAIIV4FEHU7KDLRQ6LMLT86VSIZ0SN' WHERE USERNAME ='wanda'
+---------------------------Success-------------------------------------------------------
+
+Time: 30/06/2025 10:28:00:017 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+---------------------------Success-------------------------------------------------------
+
+Time: 30/06/2025 10:28:00:034 AM
+---------------------------Success-------------------------------------------------------
+Message: exec SP_LOGIN_APPLIKASI_EPIC  'wanda'
+---------------------------Success-------------------------------------------------------
+
+Time: 30/06/2025 10:28:00:178 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT TOP 1 * FROM UIDESK_TrxAux WHERE AuxUserName='wanda' ORDER BY ID DESC
+---------------------------Success-------------------------------------------------------
+
+Time: 30/06/2025 10:28:00:283 AM
+---------------------------Success-------------------------------------------------------
+Message: UPDATE MSUSER SET LOGIN='1', IdAUX='9', DescAUX='READY', AUTHORITY='KHX1B3NPWB2YJ5LDWH34O12DYUPJCM04TXS27EZHX8PYLF8OC5' WHERE USERNAME ='wanda'
+---------------------------Success-------------------------------------------------------
+
+Time: 30/06/2025 10:28:11:336 AM
+---------------------------Success-------------------------------------------------------
+Message: exec ValidasiDataCustomer 'PageLoad','102024'
+---------------------------Success-------------------------------------------------------
+
+Time: 30/06/2025 10:07:29:267 PM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+---------------------------Success-------------------------------------------------------
+
+Time: 30/06/2025 10:07:29:684 PM
+---------------------------Success-------------------------------------------------------
+Message: UPDATE MSUSER SET LOGIN='1', IdAUX='9', DescAUX='READY', AUTHORITY='TR87TYDJZFI05O3010E11M32PULE6OEA77SAWNB3Y3WK883SAL' WHERE USERNAME ='admin'
+---------------------------Success-------------------------------------------------------
+
+Time: 30/06/2025 10:07:29:849 PM
+---------------------------Success-------------------------------------------------------
+Message: UPDATE MSUSER SET LOGIN='1', IdAUX='9', DescAUX='READY', AUTHORITY='WV0W3RA774MZAWBLPQE8Z8QWIZNXCNA7IEKV7CTMNW6IBS85X8' WHERE USERNAME ='admin'
+---------------------------Success-------------------------------------------------------
+

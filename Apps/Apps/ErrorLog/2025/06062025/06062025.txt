@@ -1,0 +1,145 @@
+Time: 06/06/2025 10:59:23:309 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 10:59:37:260 AM
+---------------------------Success-------------------------------------------------------
+Message: UPDATE MSUSER SET LOGIN='1', IdAUX='9', DescAUX='READY', AUTHORITY='WJEQ8B8VHZSTJHLXZJSSN0HJXPMPW71RHO5SAY8HTJV2H1IRKU' WHERE USERNAME =''
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 10:59:50:199 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 11:00:19:758 AM
+---------------------------Success-------------------------------------------------------
+Message: UPDATE MSUSER SET LOGIN='1', IdAUX='9', DescAUX='READY', AUTHORITY='CJKGMXTHFTMO7NL2YGQ6RQWBQAEXEVZR5LUCDK665IADGCDT35' WHERE USERNAME ='wanda'
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 11:00:20:605 AM
+---------------------------Success-------------------------------------------------------
+Message: UPDATE MSUSER SET LOGIN='1', IdAUX='9', DescAUX='READY', AUTHORITY='A5IMOIZWT1FLFQE5RPKZWTJ5H40WILL2KQJXIRQF3Z5VFLI0KP' WHERE USERNAME ='wanda'
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 11:00:43:991 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (ID) as LDAPCount from ICC_LDAP_Setting WHERE NA='Y'
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 11:00:44:004 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName='wanda' and Password='Pelni123!'
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 11:00:44:018 AM
+---------------------------Success-------------------------------------------------------
+Message: exec SP_LOGIN_APPLIKASI_EPIC  'wanda'
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 11:00:44:113 AM
+---------------------------Success-------------------------------------------------------
+Message: UPDATE MSUSER SET LOGIN='1', IdAUX='9', DescAUX='READY', AUTHORITY='AIQIL3BH5OLEIQPF6PQBD75SLXIOIKA4HW8DPZ5SYUM7HMP5DO' WHERE USERNAME ='wanda'
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 11:00:44:278 AM
+---------------------------Failed-------------------------------------------------------
+Message: EXEC [SP_INV_CHECK_LIC_SUM]  'wanda','UideskIndonesia','PELNI','2024-07-10','2050-07-10'
+Message: Thread was being aborted.
+StackTrace:    at ICC.auth_login.CheckLicense() in E:\Pelni2024\ApplicationUidesk\Apps\auth_login.aspx.vb:line 555
+   at ICC.auth_login.AccessLogin(String UserName, String Password) in E:\Pelni2024\ApplicationUidesk\Apps\auth_login.aspx.vb:line 349
+Source: ICC
+TargetSite: Void CheckLicense()
+---------------------------Failed-------------------------------------------------------
+
+Time: 06/06/2025 11:11:40:444 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (ID) as LDAPCount from ICC_LDAP_Setting WHERE NA='Y'
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 11:11:40:455 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName='wanda' and Password='Pelni123!'
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 11:11:40:517 AM
+---------------------------Success-------------------------------------------------------
+Message: exec SP_LOGIN_APPLIKASI_EPIC  'wanda'
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 11:11:40:602 AM
+---------------------------Success-------------------------------------------------------
+Message: UPDATE MSUSER SET LOGIN='1', IdAUX='9', DescAUX='READY', AUTHORITY='KDBDJYBPEKR8TK51G6QXIBBD511AXE64J601U08QZOV8OALU3J' WHERE USERNAME ='wanda'
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 11:15:22:622 AM
+---------------------------Failed-------------------------------------------------------
+Message: EXEC [SP_INV_CHECK_LIC_SUM]  'wanda','UideskIndonesia','PELNI','2024-07-10','2050-07-10'
+Message: Thread was being aborted.
+StackTrace:    at ICC.auth_login.CheckLicense() in E:\Pelni2024\ApplicationUidesk\Apps\auth_login.aspx.vb:line 555
+   at ICC.auth_login.AccessLogin(String UserName, String Password) in E:\Pelni2024\ApplicationUidesk\Apps\auth_login.aspx.vb:line 349
+Source: ICC
+TargetSite: Void CheckLicense()
+---------------------------Failed-------------------------------------------------------
+
+Time: 06/06/2025 11:15:30:565 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (ID) as LDAPCount from ICC_LDAP_Setting WHERE NA='Y'
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 11:15:30:579 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName='wanda' and Password='Pelni123!'
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 11:15:30:590 AM
+---------------------------Success-------------------------------------------------------
+Message: exec SP_LOGIN_APPLIKASI_EPIC  'wanda'
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 11:15:30:620 AM
+---------------------------Success-------------------------------------------------------
+Message: UPDATE MSUSER SET LOGIN='1', IdAUX='9', DescAUX='READY', AUTHORITY='4I2VHMB8V2AG6UAKTE083VM54B1GHWV8EEC5SWJQXU8S2407AT' WHERE USERNAME ='wanda'
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 11:15:36:111 AM
+---------------------------Failed-------------------------------------------------------
+Message: EXEC [SP_INV_CHECK_LIC_SUM]  'wanda','UideskIndonesia','PELNI','2024-07-10','2050-07-10'
+Message: Thread was being aborted.
+StackTrace:    at ICC.auth_login.CheckLicense() in E:\Pelni2024\ApplicationUidesk\Apps\auth_login.aspx.vb:line 555
+   at ICC.auth_login.AccessLogin(String UserName, String Password) in E:\Pelni2024\ApplicationUidesk\Apps\auth_login.aspx.vb:line 349
+Source: ICC
+TargetSite: Void CheckLicense()
+---------------------------Failed-------------------------------------------------------
+
+Time: 06/06/2025 11:17:43:928 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (ID) as LDAPCount from ICC_LDAP_Setting WHERE NA='Y'
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 11:17:43:939 AM
+---------------------------Success-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName='wanda' and Password='Pelni123!'
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 11:17:43:948 AM
+---------------------------Success-------------------------------------------------------
+Message: exec SP_LOGIN_APPLIKASI_EPIC  'wanda'
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 11:17:43:981 AM
+---------------------------Success-------------------------------------------------------
+Message: UPDATE MSUSER SET LOGIN='1', IdAUX='9', DescAUX='READY', AUTHORITY='ST3MMM4VQPNJO2JNWI4VPZ4X56BD8OF6NTSQGLPYVFQDAAXFQW' WHERE USERNAME ='wanda'
+---------------------------Success-------------------------------------------------------
+
+Time: 06/06/2025 11:17:46:279 AM
+---------------------------Failed-------------------------------------------------------
+Message: EXEC [SP_INV_CHECK_LIC_SUM]  'wanda','UideskIndonesia','PELNI','2024-07-10','2050-07-10'
+Message: Thread was being aborted.
+StackTrace:    at ICC.auth_login.CheckLicense() in E:\Pelni2024\ApplicationUidesk\Apps\auth_login.aspx.vb:line 555
+   at ICC.auth_login.AccessLogin(String UserName, String Password) in E:\Pelni2024\ApplicationUidesk\Apps\auth_login.aspx.vb:line 349
+Source: ICC
+TargetSite: Void CheckLicense()
+---------------------------Failed-------------------------------------------------------
+

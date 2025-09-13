@@ -1,0 +1,1640 @@
+Time: 20/06/2025 09:13:19:612 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM UIDESK_SOCIAL_ACCOUNT WHERE AccountID=''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:13:19:766 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_TrxAgentAux '9','Zahra'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:13:19:872 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_SP_TrxLoginActivity '9','Zahra','Insert'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:13:19:873 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT TOP 1 * FROM UIDESK_TrxAux WHERE AuxUserName='Zahra' ORDER BY ID DESC
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:13:25:070 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec SP_TempKotakTodolist 'Zahra', '1', 'layer1'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:13:25:199 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:13:25:686 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec DataTableTaskboardNew 'Zahra', 'Open', '1',''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:13:26:031 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK124'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:13:26:279 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:13:26:578 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:13:27:090 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:13:58:351 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM TrmMenuPreviledge Where USERID='Agent' And (UrlUser1='TrxDirect.aspx' OR UrlUser2='TrxDirect.aspx' OR UrlUser3='TrxDirect.aspx')
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:14:12:534 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM UIDESK_SOCIAL_ACCOUNT WHERE AccountID=''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:14:12:575 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_TrxAgentAux '9','Zahra'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:14:12:590 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_SP_TrxLoginActivity '9','Zahra','Insert'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:14:12:590 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT TOP 1 * FROM UIDESK_TrxAux WHERE AuxUserName='Zahra' ORDER BY ID DESC
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:14:20:063 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec SP_TempKotakTodolist 'Zahra', '1', 'layer1'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:14:20:290 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM TrmMenuPreviledge Where USERID='Agent' And (UrlUser1='TrxDirect.aspx' OR UrlUser2='TrxDirect.aspx' OR UrlUser3='TrxDirect.aspx')
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:15:733 AM
+---------------------------Success-------------------------------------------------------
+Message: exec SP_LOGIN_APPLIKASI  'zahra','Pelni123!'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:15:761 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM UIDESK_SOCIAL_ACCOUNT WHERE AccountID=''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:15:861 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_TrxAgentAux '9','Zahra'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:15:884 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_SP_TrxLoginActivity '9','Zahra','Insert'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:15:884 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT TOP 1 * FROM UIDESK_TrxAux WHERE AuxUserName='Zahra' ORDER BY ID DESC
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:15:933 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM UIDESK_SOCIAL_ACCOUNT WHERE AccountID=''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:16:012 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_TrxAgentAux '9','Zahra'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:16:037 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_SP_TrxLoginActivity '9','Zahra','Insert'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:16:038 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT TOP 1 * FROM UIDESK_TrxAux WHERE AuxUserName='Zahra' ORDER BY ID DESC
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:16:103 AM
+---------------------------Failed-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+Message: Thread was being aborted.
+StackTrace:    at ICC.auth_local.CheckLicense() in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\auth_local.aspx.vb:line 206
+   at ICC.auth_local.AccessLogin(String UserName, String Password) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\auth_local.aspx.vb:line 126
+   at ICC.auth_local.Login_ButtonSubmit_ServerClick(Object sender, EventArgs e) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\auth_local.aspx.vb:line 57
+Source: ICC
+TargetSite: Void CheckLicense()
+---------------------------Failed-------------------------------------------------------
+
+Time: 20/06/2025 09:21:17:068 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec DataTableTaskboardNew '', 'Open', '',''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:17:122 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:17:485 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK124'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:17:709 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:18:017 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:18:520 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:21:324 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec SP_TempKotakTodolist '', '', ''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:24:650 AM
+---------------------------Failed-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','','102024','-','Call','102024'
+Message: Violation of PRIMARY KEY constraint 'PK_TR_THREAD'. Cannot insert duplicate key in object 'dbo.TR_THREAD'. The duplicate key value is (Call-2006202500830481020256).
+Violation of PRIMARY KEY constraint 'PK_UIDESK_LIST_QUE'. Cannot insert duplicate key in object 'dbo.UIDESK_LIST_QUE'. The duplicate key value is (Call-2006202500830481020256, Call).
+The statement has been terminated.
+Call-2006202500830481020256-Call-2
+The statement has been terminated.
+StackTrace:    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at ICC.WebServiceTransaction.InsertTransactionThread(String TrxChannel, String TrxThreadID, String TrxNumberid, String TrxCustomerID, String TrxUsername, String TrxAccount, String TrxSubject, String TrxDescription) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\apps\WebServiceTransaction.asmx.vb:line 2048
+Source: .Net SqlClient Data Provider
+TargetSite: Void OnError(System.Data.SqlClient.SqlException, Boolean, System.Action`1[System.Action])
+---------------------------Failed-------------------------------------------------------
+
+Time: 20/06/2025 09:21:24:654 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','','102024','-','Call','102024'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:24:655 AM
+---------------------------Success-------------------------------------------------------
+Message: Call-2006202500830481020256
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:24:655 AM
+---------------------------Success-------------------------------------------------------
+Message: 202506200921245773497920
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:24:655 AM
+---------------------------Success-------------------------------------------------------
+Message: -
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:25:344 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:25:651 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:26:176 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:26:734 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:42:037 AM
+---------------------------Failed-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','','102024','-','Call','102024'
+Message: Violation of PRIMARY KEY constraint 'PK_TR_THREAD'. Cannot insert duplicate key in object 'dbo.TR_THREAD'. The duplicate key value is (Call-2006202500830481020256).
+Violation of PRIMARY KEY constraint 'PK_UIDESK_LIST_QUE'. Cannot insert duplicate key in object 'dbo.UIDESK_LIST_QUE'. The duplicate key value is (Call-2006202500830481020256, Call).
+The statement has been terminated.
+Call-2006202500830481020256-Call-2
+The statement has been terminated.
+StackTrace:    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at ICC.WebServiceTransaction.InsertTransactionThread(String TrxChannel, String TrxThreadID, String TrxNumberid, String TrxCustomerID, String TrxUsername, String TrxAccount, String TrxSubject, String TrxDescription) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\apps\WebServiceTransaction.asmx.vb:line 2048
+Source: .Net SqlClient Data Provider
+TargetSite: Void OnError(System.Data.SqlClient.SqlException, Boolean, System.Action`1[System.Action])
+---------------------------Failed-------------------------------------------------------
+
+Time: 20/06/2025 09:21:42:038 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','','102024','-','Call','102024'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:42:038 AM
+---------------------------Success-------------------------------------------------------
+Message: Call-2006202500830481020256
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:42:038 AM
+---------------------------Success-------------------------------------------------------
+Message: 202506200921419879742334
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:42:039 AM
+---------------------------Success-------------------------------------------------------
+Message: -
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:42:562 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:43:246 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:43:603 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:44:124 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:50:259 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020257','102024','102024','','102024','-','Call','102024'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:50:259 AM
+---------------------------Success-------------------------------------------------------
+Message: Call-2006202500830481020257
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:50:259 AM
+---------------------------Success-------------------------------------------------------
+Message: 202506200921501891606760
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:50:259 AM
+---------------------------Success-------------------------------------------------------
+Message: -
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:50:738 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:50:798 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrxTransactionTicket '-','Call-2006202500830481020257','','UIDESK322'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:50:815 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrxTransactionTicket 'UideskIndonesia','UideskIndonesia','','UIDESK302'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:50:833 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrxTransactionTicket 'UideskIndonesia','UideskIndonesia','','UIDESK332'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:50:850 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrxTransactionTicket 'UideskIndonesia','UideskIndonesia','','UIDESK303'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:50:865 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrxTransactionTicket 'UideskIndonesia','UideskIndonesia','','UIDESK304'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:50:881 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrxTransactionTicket 'undefined','UideskIndonesia','','UIDESK305'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:50:895 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrxTransactionTicket 'UideskIndonesia','UideskIndonesia','','UIDESK306'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:50:931 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrxTransactionTicket 'UideskIndonesia','UideskIndonesia','','UIDESK307'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:50:966 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrxTransactionTicket 'Call-2006202500830481020257','UideskIndonesia','','UIDESK319'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:51:032 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_Temp_SelectInstanNote 'Call-2006202500830481020257', 'Ticket'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:51:101 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:51:115 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:51:146 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:51:233 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:51:310 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrxTransactionTicket '250113102024','UideskIndonesia','','UIDESK331'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:51:834 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:52:473 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:52:760 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:52:904 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrxTransactionTicket '250113102024','UideskIndonesia','','UIDESK313'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:21:53:349 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrxTransactionTicket 'UideskIndonesia','UideskIndonesia','','UIDESK301'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:37:27:300 AM
+---------------------------Success-------------------------------------------------------
+Message: exec SP_LOGIN_APPLIKASI  'zahra','Pelni123!'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:37:27:324 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM UIDESK_SOCIAL_ACCOUNT WHERE AccountID=''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:37:27:407 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_TrxAgentAux '9','Zahra'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:37:27:423 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_SP_TrxLoginActivity '9','Zahra','Insert'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:37:27:423 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT TOP 1 * FROM UIDESK_TrxAux WHERE AuxUserName='Zahra' ORDER BY ID DESC
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:37:27:461 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM UIDESK_SOCIAL_ACCOUNT WHERE AccountID=''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:37:27:541 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_TrxAgentAux '9','Zahra'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:37:27:554 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_SP_TrxLoginActivity '9','Zahra','Insert'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:37:27:554 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT TOP 1 * FROM UIDESK_TrxAux WHERE AuxUserName='Zahra' ORDER BY ID DESC
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:37:27:610 AM
+---------------------------Failed-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+Message: Thread was being aborted.
+StackTrace:    at ICC.auth_local.CheckLicense() in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\auth_local.aspx.vb:line 206
+   at ICC.auth_local.AccessLogin(String UserName, String Password) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\auth_local.aspx.vb:line 126
+   at ICC.auth_local.Login_ButtonSubmit_ServerClick(Object sender, EventArgs e) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\auth_local.aspx.vb:line 57
+Source: ICC
+TargetSite: Void CheckLicense()
+---------------------------Failed-------------------------------------------------------
+
+Time: 20/06/2025 09:37:28:521 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK124'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:37:28:616 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:37:29:161 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:37:29:485 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:37:29:972 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:37:34:247 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec SP_TempKotakTodolist 'Zahra', '1', 'layer1'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:37:34:802 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec DataTableTaskboardNew 'Zahra', 'Open', '1',''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:06:739 AM
+---------------------------Success-------------------------------------------------------
+Message: exec SP_LOGIN_APPLIKASI  'zahra','Pelni123!'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:06:768 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM UIDESK_SOCIAL_ACCOUNT WHERE AccountID=''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:06:860 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_TrxAgentAux '9','Zahra'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:06:879 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_SP_TrxLoginActivity '9','Zahra','Insert'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:06:879 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT TOP 1 * FROM UIDESK_TrxAux WHERE AuxUserName='Zahra' ORDER BY ID DESC
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:06:937 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM UIDESK_SOCIAL_ACCOUNT WHERE AccountID=''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:07:030 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_TrxAgentAux '9','Zahra'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:07:046 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_SP_TrxLoginActivity '9','Zahra','Insert'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:07:047 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT TOP 1 * FROM UIDESK_TrxAux WHERE AuxUserName='Zahra' ORDER BY ID DESC
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:07:097 AM
+---------------------------Failed-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+Message: Thread was being aborted.
+StackTrace:    at ICC.auth_local.CheckLicense() in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\auth_local.aspx.vb:line 206
+   at ICC.auth_local.AccessLogin(String UserName, String Password) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\auth_local.aspx.vb:line 126
+   at ICC.auth_local.Login_ButtonSubmit_ServerClick(Object sender, EventArgs e) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\auth_local.aspx.vb:line 57
+Source: ICC
+TargetSite: Void CheckLicense()
+---------------------------Failed-------------------------------------------------------
+
+Time: 20/06/2025 09:41:22:367 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM USER_SettingChannel Where UserName='Zahra' And Url='2_taskboard.aspx'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:23:391 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK124'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:23:458 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:24:036 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:24:282 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:27:997 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec SP_TempKotakTodolist 'Zahra', '1', 'layer1'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:28:401 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:28:613 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec DataTableTaskboardNew 'Zahra', 'Open', '1',''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:52:672 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:52:889 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:53:024 AM
+---------------------------Failed-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','Zahra','102024','-','Call','102024'
+Message: Violation of PRIMARY KEY constraint 'PK_TR_THREAD'. Cannot insert duplicate key in object 'dbo.TR_THREAD'. The duplicate key value is (Call-2006202500830481020256).
+Violation of PRIMARY KEY constraint 'PK_UIDESK_LIST_QUE'. Cannot insert duplicate key in object 'dbo.UIDESK_LIST_QUE'. The duplicate key value is (Call-2006202500830481020256, Call).
+The statement has been terminated.
+Call-2006202500830481020256-Call-2
+The statement has been terminated.
+StackTrace:    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at ICC.WebServiceTransaction.InsertTransactionThread(String TrxChannel, String TrxThreadID, String TrxNumberid, String TrxCustomerID, String TrxUsername, String TrxAccount, String TrxSubject, String TrxDescription) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\apps\WebServiceTransaction.asmx.vb:line 2048
+Source: .Net SqlClient Data Provider
+TargetSite: Void OnError(System.Data.SqlClient.SqlException, Boolean, System.Action`1[System.Action])
+---------------------------Failed-------------------------------------------------------
+
+Time: 20/06/2025 09:41:53:030 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','Zahra','102024','-','Call','102024'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:53:030 AM
+---------------------------Success-------------------------------------------------------
+Message: Call-2006202500830481020256
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:53:030 AM
+---------------------------Success-------------------------------------------------------
+Message: 202506200941529019269865
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:53:030 AM
+---------------------------Success-------------------------------------------------------
+Message: -
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:53:352 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:53:455 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:53:862 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:53:915 AM
+---------------------------Failed-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','Zahra','102024','-','Call','102024'
+Message: Violation of PRIMARY KEY constraint 'PK_TR_THREAD'. Cannot insert duplicate key in object 'dbo.TR_THREAD'. The duplicate key value is (Call-2006202500830481020256).
+Violation of PRIMARY KEY constraint 'PK_UIDESK_LIST_QUE'. Cannot insert duplicate key in object 'dbo.UIDESK_LIST_QUE'. The duplicate key value is (Call-2006202500830481020256, Call).
+The statement has been terminated.
+Call-2006202500830481020256-Call-2
+The statement has been terminated.
+StackTrace:    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at ICC.WebServiceTransaction.InsertTransactionThread(String TrxChannel, String TrxThreadID, String TrxNumberid, String TrxCustomerID, String TrxUsername, String TrxAccount, String TrxSubject, String TrxDescription) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\apps\WebServiceTransaction.asmx.vb:line 2048
+Source: .Net SqlClient Data Provider
+TargetSite: Void OnError(System.Data.SqlClient.SqlException, Boolean, System.Action`1[System.Action])
+---------------------------Failed-------------------------------------------------------
+
+Time: 20/06/2025 09:41:53:916 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','Zahra','102024','-','Call','102024'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:53:916 AM
+---------------------------Success-------------------------------------------------------
+Message: Call-2006202500830481020256
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:53:916 AM
+---------------------------Success-------------------------------------------------------
+Message: 202506200941538648111785
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:53:917 AM
+---------------------------Success-------------------------------------------------------
+Message: -
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:54:158 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:54:463 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:41:54:974 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:42:23:661 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:42:52:555 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:43:23:629 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:43:52:435 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:44:23:644 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:44:52:444 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:46:11:106 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM UIDESK_SOCIAL_ACCOUNT WHERE AccountID=''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:46:11:324 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_TrxAgentAux '9','Zahra'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:46:11:371 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_SP_TrxLoginActivity '9','Zahra','Insert'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:46:11:372 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT TOP 1 * FROM UIDESK_TrxAux WHERE AuxUserName='Zahra' ORDER BY ID DESC
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:46:12:949 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM USER_SettingChannel Where UserName='Zahra' And Url='2_taskboard.aspx'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:46:13:760 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK124'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:46:13:916 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec DataTableTaskboardNew 'Zahra', 'Open', '1',''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:46:14:337 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:46:14:947 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:46:15:214 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:46:15:322 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:46:20:906 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec SP_TempKotakTodolist 'Zahra', '1', 'layer1'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:23:500 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM UIDESK_SOCIAL_ACCOUNT WHERE AccountID=''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:23:736 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_TrxAgentAux '9','Zahra'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:23:827 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_SP_TrxLoginActivity '9','Zahra','Insert'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:23:828 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT TOP 1 * FROM UIDESK_TrxAux WHERE AuxUserName='Zahra' ORDER BY ID DESC
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:30:577 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM USER_SettingChannel Where UserName='Zahra' And Url='2_taskboard.aspx'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:31:351 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:31:399 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:31:825 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK124'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:35:605 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec SP_TempKotakTodolist 'Zahra', '1', 'layer1'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:36:128 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:36:439 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:36:638 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec DataTableTaskboardNew 'Zahra', 'Open', '1',''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:42:845 AM
+---------------------------Failed-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','Zahra','102024','-','Call','102024'
+Message: Violation of PRIMARY KEY constraint 'PK_TR_THREAD'. Cannot insert duplicate key in object 'dbo.TR_THREAD'. The duplicate key value is (Call-2006202500830481020256).
+Violation of PRIMARY KEY constraint 'PK_UIDESK_LIST_QUE'. Cannot insert duplicate key in object 'dbo.UIDESK_LIST_QUE'. The duplicate key value is (Call-2006202500830481020256, Call).
+The statement has been terminated.
+Call-2006202500830481020256-Call-2
+The statement has been terminated.
+StackTrace:    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at ICC.WebServiceTransaction.InsertTransactionThread(String TrxChannel, String TrxThreadID, String TrxNumberid, String TrxCustomerID, String TrxUsername, String TrxAccount, String TrxSubject, String TrxDescription) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\apps\WebServiceTransaction.asmx.vb:line 2048
+Source: .Net SqlClient Data Provider
+TargetSite: Void OnError(System.Data.SqlClient.SqlException, Boolean, System.Action`1[System.Action])
+---------------------------Failed-------------------------------------------------------
+
+Time: 20/06/2025 09:49:42:847 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','Zahra','102024','-','Call','102024'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:42:848 AM
+---------------------------Success-------------------------------------------------------
+Message: Call-2006202500830481020256
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:42:848 AM
+---------------------------Success-------------------------------------------------------
+Message: 202506200949427765620407
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:42:849 AM
+---------------------------Success-------------------------------------------------------
+Message: -
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:43:326 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:44:402 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:44:846 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:49:45:358 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:07:601 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM UIDESK_SOCIAL_ACCOUNT WHERE AccountID=''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:07:748 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_TrxAgentAux '9','Zahra'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:07:768 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_SP_TrxLoginActivity '9','Zahra','Insert'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:07:769 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT TOP 1 * FROM UIDESK_TrxAux WHERE AuxUserName='Zahra' ORDER BY ID DESC
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:08:238 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM USER_SettingChannel Where UserName='Zahra' And Url='2_taskboard.aspx'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:08:839 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK124'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:08:890 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:09:528 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:09:817 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:13:561 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec SP_TempKotakTodolist 'Zahra', '1', 'layer1'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:13:927 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:14:107 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec DataTableTaskboardNew 'Zahra', 'Open', '1',''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:23:653 AM
+---------------------------Failed-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','Zahra','102024','-','Call','102024'
+Message: Violation of PRIMARY KEY constraint 'PK_TR_THREAD'. Cannot insert duplicate key in object 'dbo.TR_THREAD'. The duplicate key value is (Call-2006202500830481020256).
+Violation of PRIMARY KEY constraint 'PK_UIDESK_LIST_QUE'. Cannot insert duplicate key in object 'dbo.UIDESK_LIST_QUE'. The duplicate key value is (Call-2006202500830481020256, Call).
+The statement has been terminated.
+Call-2006202500830481020256-Call-2
+The statement has been terminated.
+StackTrace:    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at ICC.WebServiceTransaction.InsertTransactionThread(String TrxChannel, String TrxThreadID, String TrxNumberid, String TrxCustomerID, String TrxUsername, String TrxAccount, String TrxSubject, String TrxDescription) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\apps\WebServiceTransaction.asmx.vb:line 2048
+Source: .Net SqlClient Data Provider
+TargetSite: Void OnError(System.Data.SqlClient.SqlException, Boolean, System.Action`1[System.Action])
+---------------------------Failed-------------------------------------------------------
+
+Time: 20/06/2025 09:51:23:658 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','Zahra','102024','-','Call','102024'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:23:659 AM
+---------------------------Success-------------------------------------------------------
+Message: Call-2006202500830481020256
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:23:659 AM
+---------------------------Success-------------------------------------------------------
+Message: 202506200951235661530711
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:23:660 AM
+---------------------------Success-------------------------------------------------------
+Message: -
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:24:126 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:24:846 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:25:125 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:51:25:668 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:14:231 AM
+---------------------------Success-------------------------------------------------------
+Message: exec SP_LOGIN_APPLIKASI  'zahra','Pelni123!'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:14:428 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM UIDESK_SOCIAL_ACCOUNT WHERE AccountID=''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:14:710 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_TrxAgentAux '9','Zahra'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:14:896 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_SP_TrxLoginActivity '9','Zahra','Insert'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:14:898 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT TOP 1 * FROM UIDESK_TrxAux WHERE AuxUserName='Zahra' ORDER BY ID DESC
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:15:230 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM UIDESK_SOCIAL_ACCOUNT WHERE AccountID=''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:15:701 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_TrxAgentAux '9','Zahra'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:15:728 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_SP_TrxLoginActivity '9','Zahra','Insert'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:15:729 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT TOP 1 * FROM UIDESK_TrxAux WHERE AuxUserName='Zahra' ORDER BY ID DESC
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:15:836 AM
+---------------------------Failed-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+Message: Thread was being aborted.
+StackTrace:    at ICC.auth_local.CheckLicense() in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\auth_local.aspx.vb:line 206
+   at ICC.auth_local.AccessLogin(String UserName, String Password) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\auth_local.aspx.vb:line 126
+   at ICC.auth_local.Login_ButtonSubmit_ServerClick(Object sender, EventArgs e) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\auth_local.aspx.vb:line 57
+Source: ICC
+TargetSite: Void CheckLicense()
+---------------------------Failed-------------------------------------------------------
+
+Time: 20/06/2025 09:55:16:335 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM USER_SettingChannel Where UserName='Zahra' And Url='2_taskboard.aspx'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:16:835 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK124'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:16:916 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:17:940 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:18:340 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:18:531 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec DataTableTaskboardNew 'Zahra', 'Open', '1',''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:18:862 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:22:699 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec SP_TempKotakTodolist 'Zahra', '1', 'layer1'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:29:329 AM
+---------------------------Failed-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','Zahra','102024','-','Call','102024'
+Message: Violation of PRIMARY KEY constraint 'PK_TR_THREAD'. Cannot insert duplicate key in object 'dbo.TR_THREAD'. The duplicate key value is (Call-2006202500830481020256).
+Violation of PRIMARY KEY constraint 'PK_UIDESK_LIST_QUE'. Cannot insert duplicate key in object 'dbo.UIDESK_LIST_QUE'. The duplicate key value is (Call-2006202500830481020256, Call).
+The statement has been terminated.
+Call-2006202500830481020256-Call-2
+The statement has been terminated.
+StackTrace:    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at ICC.WebServiceTransaction.InsertTransactionThread(String TrxChannel, String TrxThreadID, String TrxNumberid, String TrxCustomerID, String TrxUsername, String TrxAccount, String TrxSubject, String TrxDescription) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\apps\WebServiceTransaction.asmx.vb:line 2048
+Source: .Net SqlClient Data Provider
+TargetSite: Void OnError(System.Data.SqlClient.SqlException, Boolean, System.Action`1[System.Action])
+---------------------------Failed-------------------------------------------------------
+
+Time: 20/06/2025 09:55:29:335 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','Zahra','102024','-','Call','102024'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:29:336 AM
+---------------------------Success-------------------------------------------------------
+Message: Call-2006202500830481020256
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:29:337 AM
+---------------------------Success-------------------------------------------------------
+Message: 202506200955292303976798
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:29:337 AM
+---------------------------Success-------------------------------------------------------
+Message: -
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:29:778 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:30:500 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:30:780 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:55:31:292 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:56:17:669 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:56:24:290 AM
+---------------------------Failed-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','Zahra','102024','-','Call','102024'
+Message: Violation of PRIMARY KEY constraint 'PK_TR_THREAD'. Cannot insert duplicate key in object 'dbo.TR_THREAD'. The duplicate key value is (Call-2006202500830481020256).
+Violation of PRIMARY KEY constraint 'PK_UIDESK_LIST_QUE'. Cannot insert duplicate key in object 'dbo.UIDESK_LIST_QUE'. The duplicate key value is (Call-2006202500830481020256, Call).
+The statement has been terminated.
+Call-2006202500830481020256-Call-2
+The statement has been terminated.
+StackTrace:    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at ICC.WebServiceTransaction.InsertTransactionThread(String TrxChannel, String TrxThreadID, String TrxNumberid, String TrxCustomerID, String TrxUsername, String TrxAccount, String TrxSubject, String TrxDescription) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\apps\WebServiceTransaction.asmx.vb:line 2048
+Source: .Net SqlClient Data Provider
+TargetSite: Void OnError(System.Data.SqlClient.SqlException, Boolean, System.Action`1[System.Action])
+---------------------------Failed-------------------------------------------------------
+
+Time: 20/06/2025 09:56:24:290 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','Zahra','102024','-','Call','102024'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:56:24:291 AM
+---------------------------Success-------------------------------------------------------
+Message: Call-2006202500830481020256
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:56:24:291 AM
+---------------------------Success-------------------------------------------------------
+Message: 202506200956242317507322
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:56:24:292 AM
+---------------------------Success-------------------------------------------------------
+Message: -
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:56:24:784 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:56:25:286 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:56:26:433 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 09:56:26:804 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:18:231 AM
+---------------------------Success-------------------------------------------------------
+Message: exec SP_LOGIN_APPLIKASI  'zahra','Pelni123!'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:18:524 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM UIDESK_SOCIAL_ACCOUNT WHERE AccountID=''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:18:660 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_TrxAgentAux '9','Zahra'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:18:678 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_SP_TrxLoginActivity '9','Zahra','Insert'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:18:679 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT TOP 1 * FROM UIDESK_TrxAux WHERE AuxUserName='Zahra' ORDER BY ID DESC
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:18:715 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM UIDESK_SOCIAL_ACCOUNT WHERE AccountID=''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:18:788 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_TrxAgentAux '9','Zahra'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:18:818 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_SP_TrxLoginActivity '9','Zahra','Insert'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:18:818 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT TOP 1 * FROM UIDESK_TrxAux WHERE AuxUserName='Zahra' ORDER BY ID DESC
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:18:907 AM
+---------------------------Failed-------------------------------------------------------
+Message: Select COUNT (UserID) as userID from msUser where UserName=@uservalue
+Message: Thread was being aborted.
+StackTrace:    at ICC.auth_local.CheckLicense() in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\auth_local.aspx.vb:line 206
+   at ICC.auth_local.AccessLogin(String UserName, String Password) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\auth_local.aspx.vb:line 126
+   at ICC.auth_local.Login_ButtonSubmit_ServerClick(Object sender, EventArgs e) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\auth_local.aspx.vb:line 57
+Source: ICC
+TargetSite: Void CheckLicense()
+---------------------------Failed-------------------------------------------------------
+
+Time: 20/06/2025 10:08:19:182 AM
+---------------------------Success-------------------------------------------------------
+Message: SELECT * FROM USER_SettingChannel Where UserName='Zahra' And Url='2_taskboard.aspx'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:19:576 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK124'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:19:609 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:20:380 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec DataTableTaskboardNew 'Zahra', 'Open', '1',''
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:25:848 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec SP_TempKotakTodolist 'Zahra', '1', 'layer1'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:26:880 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:28:172 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:28:498 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:39:039 AM
+---------------------------Failed-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','Zahra','102024','-','Call','102024'
+Message: Violation of PRIMARY KEY constraint 'PK_TR_THREAD'. Cannot insert duplicate key in object 'dbo.TR_THREAD'. The duplicate key value is (Call-2006202500830481020256).
+Violation of PRIMARY KEY constraint 'PK_UIDESK_LIST_QUE'. Cannot insert duplicate key in object 'dbo.UIDESK_LIST_QUE'. The duplicate key value is (Call-2006202500830481020256, Call).
+The statement has been terminated.
+Call-2006202500830481020256-Call-2
+The statement has been terminated.
+StackTrace:    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at ICC.WebServiceTransaction.InsertTransactionThread(String TrxChannel, String TrxThreadID, String TrxNumberid, String TrxCustomerID, String TrxUsername, String TrxAccount, String TrxSubject, String TrxDescription) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\apps\WebServiceTransaction.asmx.vb:line 2048
+Source: .Net SqlClient Data Provider
+TargetSite: Void OnError(System.Data.SqlClient.SqlException, Boolean, System.Action`1[System.Action])
+---------------------------Failed-------------------------------------------------------
+
+Time: 20/06/2025 10:08:39:041 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','Zahra','102024','-','Call','102024'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:39:041 AM
+---------------------------Success-------------------------------------------------------
+Message: Call-2006202500830481020256
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:39:041 AM
+---------------------------Success-------------------------------------------------------
+Message: 202506201008363469976433
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:39:041 AM
+---------------------------Success-------------------------------------------------------
+Message: -
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:39:970 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:40:853 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:41:691 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:08:42:377 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:09:19:663 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:09:36:642 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:10:19:810 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:10:36:670 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:11:19:737 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:11:36:813 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:12:19:725 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:12:36:822 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:13:19:665 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:13:36:640 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:14:19:695 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:14:36:747 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:15:20:647 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:15:37:742 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:16:21:673 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:16:38:652 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:17:22:652 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:17:40:058 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:17:56:090 AM
+---------------------------Failed-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','Zahra','102024','-','Call','102024'
+Message: Violation of PRIMARY KEY constraint 'PK_TR_THREAD'. Cannot insert duplicate key in object 'dbo.TR_THREAD'. The duplicate key value is (Call-2006202500830481020256).
+Violation of PRIMARY KEY constraint 'PK_UIDESK_LIST_QUE'. Cannot insert duplicate key in object 'dbo.UIDESK_LIST_QUE'. The duplicate key value is (Call-2006202500830481020256, Call).
+The statement has been terminated.
+Call-2006202500830481020256-Call-2
+The statement has been terminated.
+StackTrace:    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at ICC.WebServiceTransaction.InsertTransactionThread(String TrxChannel, String TrxThreadID, String TrxNumberid, String TrxCustomerID, String TrxUsername, String TrxAccount, String TrxSubject, String TrxDescription) in C:\Project\Pelni2025\Pelni2024\ApplicationUidesk\Apps\apps\WebServiceTransaction.asmx.vb:line 2048
+Source: .Net SqlClient Data Provider
+TargetSite: Void OnError(System.Data.SqlClient.SqlException, Boolean, System.Action`1[System.Action])
+---------------------------Failed-------------------------------------------------------
+
+Time: 20/06/2025 10:17:56:091 AM
+---------------------------Success-------------------------------------------------------
+Message: exec UIDESK_Temp_InsertThread 'Call','-','Call-2006202500830481020256','102024','102024','Zahra','102024','-','Call','102024'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:17:56:091 AM
+---------------------------Success-------------------------------------------------------
+Message: Call-2006202500830481020256
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:17:56:092 AM
+---------------------------Success-------------------------------------------------------
+Message: 202506201017560332589664
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:17:56:093 AM
+---------------------------Success-------------------------------------------------------
+Message: -
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:17:56:647 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:17:57:435 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK132'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:17:57:650 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK14'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:17:58:165 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK66'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:18:23:648 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:18:40:636 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:19:23:866 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:19:41:646 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:20:23:656 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
+Time: 20/06/2025 10:20:42:672 AM
+---------------------------Success-------------------------------------------------------
+Message: Exec UIDESK_TrmDropdown 'UideskIndonesia','Zahra','UIDESK300'
+---------------------------Success-------------------------------------------------------
+
